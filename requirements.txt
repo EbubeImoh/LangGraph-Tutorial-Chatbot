@@ -1,0 +1,8 @@
+langgraph
+langsmith
+langchain
+langchain-core
+langchain-google-genai
+langchain-community
+langchain-tavily
+python-dotenv
